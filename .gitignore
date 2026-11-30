@@ -1,0 +1,18 @@
+# Obsidian 工作区缓存（每台设备不同，不入库）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Syncthing 同步残留
+.stfolder/
+.stversions/
+.stignore
+
+# 本地备份
+*.bak
+*.bak.*
+*.bak2.*
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
