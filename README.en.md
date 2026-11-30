@@ -23,9 +23,9 @@ The manuscript is free to read. Commercial use is not permitted without a licens
 
 ## About this work
 
-- Not every idea here is wholly original. Many build on the theories of related philosophers and scientists; any infringement can be corrected on request.
-- The abstraction theory differs substantially from the historical Plato. His name is borrowed only as a familiar stepping stone to make the ideas easier to grasp.
-- This is not a collection of hypotheses or opinions; it is a closed-loop theory. The author is still learning to express it clearly and will keep refining the writing.
+- Not every idea here is wholly original. Many build on the theories of related philosophers and scientists. If any borrowing is improperly attributed, please point it out and the author will correct it.
+- The abstraction portion of the theory differs considerably from the traditional philosophical notion of abstraction; only the name is borrowed, to help readers quickly grasp part of the idea.
+- This theory is not merely a set of hypotheses; it is a closed-loop theory. The author's writing is still being refined, and the text will keep improving.
 - The work is the author's own synthesis with assistance from AI. It concerns no social group and contains nothing about gender, organizations, demographics, or politics.
 - The theory is open to read for free. A computational system based on it is under personal development, and discussion is welcome.
 
@@ -37,9 +37,9 @@ The manuscript is free to read. Commercial use is not permitted without a licens
 
 ## On a computational implementation
 
-- In principle the theory can be built into a complete runnable system. It differs substantially from today's vector-based computation: it is not a black-box design and requires less computation.
-- The author is not a trained programmer and is still learning, so progress is slow. Anyone interested in collaborating is welcome to get in touch.
-- The project is currently being drafted with the help of current vector-based models. Turning it into a runnable system still needs a good deal more detailed design.
+- In principle it can be written as a complete runnable system. That system differs considerably from today's vector-based artificial intelligence: it is not a black-box design, and it needs less computation.
+- The author is not a programmer by training and is still learning, so development is not very efficient. Anyone interested in collaborating is welcome to get in touch.
+- Existing artificial-intelligence tools are being used only to help write the code. Reaching a runnable system still needs more detailed design.
 
 ## License
 
