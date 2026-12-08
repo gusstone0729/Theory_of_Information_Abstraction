@@ -5,6 +5,7 @@
 [中文](README.md) ｜ English
 
 Author: Gus Stone
+
 A systematic philosophical theory designed to work well together with artificial intelligence.
 The manuscript is free to read. Commercial use is not permitted without a license.
 
